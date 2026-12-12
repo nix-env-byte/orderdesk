@@ -1,0 +1,5 @@
+{
+  "ESP": {"name":"Espresso","cents":270},
+  "OAT": {"name":"Oat latte","cents":420},
+  "ROLL": {"name":"Cinnamon roll","cents":340}
+}

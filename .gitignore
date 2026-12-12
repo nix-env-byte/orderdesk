@@ -1,0 +1,11 @@
+/build*/
+.venv/
+__pycache__/
+*.py[cod]
+*.db*
+*.sqlite*
+.ruff_cache/
+.env
+/output/
+
+.DS_Store
